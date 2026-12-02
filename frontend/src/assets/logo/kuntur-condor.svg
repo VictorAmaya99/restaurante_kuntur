@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cóndor andino, logo de Kuntur">
+  <!-- Fondo: sol andino (Inti) en amarillo ají con borde rojo rocoto -->
+  <circle cx="256" cy="256" r="240" fill="#F2A900" stroke="#A61C1C" stroke-width="14"/>
+  <!-- Ala izquierda con plumas; el grupo se repite espejado para la derecha -->
+  <g id="ala">
+    <path d="M232 215 C180 188 110 168 44 176 L80 210 L58 232 L102 246 L88 270 L130 278 L124 300 L166 300 L172 322 L214 302 L232 290 Z" fill="#2A1608"/>
+    <!-- Franja blanca de las alas del cóndor (en crema) -->
+    <path d="M150 208 L218 224 L208 248 L140 230 Z" fill="#FFF4D6"/>
+  </g>
+  <use href="#ala" transform="translate(512 0) scale(-1 1)"/>
+  <!-- Cola -->
+  <path d="M234 360 L242 428 L256 436 L270 428 L278 360 Z" fill="#2A1608"/>
+  <!-- Cuerpo -->
+  <path d="M256 200 C232 205 222 250 226 300 C230 340 245 372 256 388 C267 372 282 340 286 300 C290 250 280 205 256 200 Z" fill="#2A1608"/>
+  <!-- Cuello pelado en rojo y collar de plumas en crema -->
+  <path d="M244 188 L268 188 L274 212 L238 212 Z" fill="#A61C1C"/>
+  <ellipse cx="256" cy="214" rx="36" ry="16" fill="#FFF4D6"/>
+  <!-- Cabeza roja, pico ganchudo y ojo -->
+  <circle cx="256" cy="172" r="24" fill="#A61C1C"/>
+  <path d="M238 176 Q218 178 222 198 Q236 196 244 186 Z" fill="#FFF4D6" stroke="#2A1608" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="250" cy="168" r="5" fill="#FFF4D6"/>
+  <circle cx="249" cy="168" r="2.5" fill="#2A1608"/>
+</svg>

@@ -1,0 +1,24 @@
+<!-- Pantalla de presentacion animada de Kuntur -->
+<ion-content [fullscreen]="true">
+  <!-- Contenedor que ocupa toda la pantalla y reparte los elementos sin dejar espacios vacios -->
+  <div class="splash">
+    <!-- Condor: aparece con las alas abriendose y despues flota suavemente -->
+    <img class="splash__logo" src="assets/logo/kuntur-condor.svg" alt="Cóndor andino, logo de Kuntur" />
+
+    <!-- Nombre del restaurante y frase descriptiva -->
+    <div class="splash__titulo">
+      <h1 class="splash__nombre">Kuntur</h1>
+      <p class="splash__frase">Restaurante de comida peruana</p>
+    </div>
+
+    <!-- Tarjeta con el nombre del grupo y los integrantes -->
+    <div class="splash__tarjeta">
+      <p class="splash__etiqueta">Grupo</p>
+      <p class="splash__dato">{{ grupo }}</p>
+      <p class="splash__etiqueta">Integrante</p>
+      @for (integrante of integrantes; track integrante) {
+        <p class="splash__dato">{{ integrante }}</p>
+      }
+    </div>
+  </div>
+</ion-content>

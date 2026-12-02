@@ -1,0 +1,87 @@
+/* Fondo marron de la paleta de Kuntur */
+ion-content {
+  --background: var(--kuntur-marron);
+}
+
+/* Contenedor a pantalla completa: reparte los elementos de forma pareja */
+.splash {
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  text-align: center;
+  padding: 4vh 6vw;
+}
+
+/* Condor: su tamano depende del ancho y del alto para no cortarse en ningun celular */
+.splash__logo {
+  width: min(68vw, 38vh);
+  height: auto;
+  /* Primero se abre (1.6 s) y despues flota de forma continua */
+  animation: abrirAlas 1.6s ease-out both, flotar 3s ease-in-out 1.6s infinite;
+}
+
+/* Nombre del restaurante en amarillo aji (buen contraste sobre el marron) */
+.splash__nombre {
+  margin: 0;
+  font-size: clamp(2.8rem, 15vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--kuntur-amarillo);
+  animation: aparecer 1s ease-out 1.2s both;
+}
+
+/* Frase descriptiva en crema */
+.splash__frase {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.1rem, 5vw, 1.6rem);
+  color: var(--kuntur-crema);
+  animation: aparecer 1s ease-out 1.6s both;
+}
+
+/* Tarjeta azul con los datos del grupo */
+.splash__tarjeta {
+  width: 100%;
+  max-width: 28rem;
+  box-sizing: border-box;
+  padding: 1.2rem 1rem;
+  border-radius: 1rem;
+  background: var(--kuntur-azul);
+  animation: aparecer 1s ease-out 2s both;
+}
+
+/* Etiquetas ("Grupo", "Integrante") en amarillo */
+.splash__etiqueta {
+  margin: 0.4rem 0 0;
+  font-size: clamp(0.95rem, 4vw, 1.2rem);
+  color: var(--kuntur-amarillo);
+}
+
+/* Datos en crema y con buen tamano */
+.splash__dato {
+  margin: 0.1rem 0 0.5rem;
+  font-size: clamp(1.3rem, 6vw, 1.9rem);
+  font-weight: 700;
+  color: var(--kuntur-crema);
+}
+
+/* Animacion: el logo se ensancha como unas alas que se abren */
+@keyframes abrirAlas {
+  0%   { opacity: 0; transform: scale(0.15, 0.7); }
+  70%  { opacity: 1; transform: scale(1.06, 1.02); }
+  100% { opacity: 1; transform: scale(1, 1); }
+}
+
+/* Animacion: movimiento suave de arriba hacia abajo, como en vuelo */
+@keyframes flotar {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-1.2vh); }
+}
+
+/* Animacion: aparicion gradual con un pequeno ascenso */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(2vh); }
+  to   { opacity: 1; transform: translateY(0); }
+}
