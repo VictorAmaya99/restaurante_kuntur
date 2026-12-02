@@ -1,2 +1,209 @@
 // For information on how to create your own theme, please refer to:
 // https://ionicframework.com/docs/theming/
+
+/* ===== PALETA DE KUNTUR =====
+   Colores de la cocina peruana con contraste verificado (texto crema o marron oscuro).
+   Sin blancos, sin negros y sin modo oscuro, como pide el enunciado. */
+:root {
+  /* El celular nunca debe activar el modo oscuro */
+  color-scheme: light;
+
+  /* Colores propios de Kuntur */
+  --kuntur-marron: #5E3A1E;
+  --kuntur-rojo: #A61C1C;
+  --kuntur-verde: #1E6B45;
+  --kuntur-azul: #1F3A5F;
+  --kuntur-amarillo: #F2A900;
+  --kuntur-crema: #FFF4D6;
+
+  /* Color primary */
+  --ion-color-primary: #A61C1C;
+  --ion-color-primary-rgb: 166,28,28;
+  --ion-color-primary-contrast: #FFF4D6;
+  --ion-color-primary-contrast-rgb: 255,244,214;
+  --ion-color-primary-shade: #921919;
+  --ion-color-primary-tint: #af3333;
+
+  /* Color secondary */
+  --ion-color-secondary: #1F3A5F;
+  --ion-color-secondary-rgb: 31,58,95;
+  --ion-color-secondary-contrast: #FFF4D6;
+  --ion-color-secondary-contrast-rgb: 255,244,214;
+  --ion-color-secondary-shade: #1b3354;
+  --ion-color-secondary-tint: #354e6f;
+
+  /* Color tertiary */
+  --ion-color-tertiary: #5E3A1E;
+  --ion-color-tertiary-rgb: 94,58,30;
+  --ion-color-tertiary-contrast: #FFF4D6;
+  --ion-color-tertiary-contrast-rgb: 255,244,214;
+  --ion-color-tertiary-shade: #53331a;
+  --ion-color-tertiary-tint: #6e4e35;
+
+  /* Color success */
+  --ion-color-success: #1E6B45;
+  --ion-color-success-rgb: 30,107,69;
+  --ion-color-success-contrast: #FFF4D6;
+  --ion-color-success-contrast-rgb: 255,244,214;
+  --ion-color-success-shade: #1a5e3d;
+  --ion-color-success-tint: #357a58;
+
+  /* Color warning */
+  --ion-color-warning: #F2A900;
+  --ion-color-warning-rgb: 242,169,0;
+  --ion-color-warning-contrast: #2A1608;
+  --ion-color-warning-contrast-rgb: 42,22,8;
+  --ion-color-warning-shade: #d59500;
+  --ion-color-warning-tint: #f3b21a;
+
+  /* Color danger */
+  --ion-color-danger: #A61C1C;
+  --ion-color-danger-rgb: 166,28,28;
+  --ion-color-danger-contrast: #FFF4D6;
+  --ion-color-danger-contrast-rgb: 255,244,214;
+  --ion-color-danger-shade: #921919;
+  --ion-color-danger-tint: #af3333;
+
+  /* Color light */
+  --ion-color-light: #F2A900;
+  --ion-color-light-rgb: 242,169,0;
+  --ion-color-light-contrast: #2A1608;
+  --ion-color-light-contrast-rgb: 42,22,8;
+  --ion-color-light-shade: #d59500;
+  --ion-color-light-tint: #f3b21a;
+
+  /* Color medium */
+  --ion-color-medium: #1F3A5F;
+  --ion-color-medium-rgb: 31,58,95;
+  --ion-color-medium-contrast: #FFF4D6;
+  --ion-color-medium-contrast-rgb: 255,244,214;
+  --ion-color-medium-shade: #1b3354;
+  --ion-color-medium-tint: #354e6f;
+
+  /* Color dark */
+  --ion-color-dark: #5E3A1E;
+  --ion-color-dark-rgb: 94,58,30;
+  --ion-color-dark-contrast: #FFF4D6;
+  --ion-color-dark-contrast-rgb: 255,244,214;
+  --ion-color-dark-shade: #53331a;
+  --ion-color-dark-tint: #6e4e35;
+
+  /* Fondo general y texto */
+  --ion-background-color: #5E3A1E;
+  --ion-background-color-rgb: 94,58,30;
+  --ion-text-color: #FFF4D6;
+  --ion-text-color-rgb: 255,244,214;
+
+  /* Barra superior, items y tarjetas */
+  --ion-toolbar-background: #A61C1C;
+  --ion-toolbar-color: #FFF4D6;
+  --ion-item-background: #1F3A5F;
+  --ion-item-color: #FFF4D6;
+  --ion-card-background: #1F3A5F;
+  --ion-card-color: #FFF4D6;
+
+  /* Tonos intermedios entre el fondo y el texto (bordes, placeholders) */
+  --ion-color-step-50: #664327;
+  --ion-color-step-100: #6e4d30;
+  --ion-color-step-150: #76563a;
+  --ion-color-step-200: #7e5f43;
+  --ion-color-step-250: #86694c;
+  --ion-color-step-300: #8e7255;
+  --ion-color-step-350: #967b5e;
+  --ion-color-step-400: #9e8468;
+  --ion-color-step-450: #a68e71;
+  --ion-color-step-500: #af977a;
+  --ion-color-step-550: #b7a083;
+  --ion-color-step-600: #bfaa8c;
+  --ion-color-step-650: #c7b396;
+  --ion-color-step-700: #cfbc9f;
+  --ion-color-step-750: #d7c6a8;
+  --ion-color-step-800: #dfcfb1;
+  --ion-color-step-850: #e7d8ba;
+  --ion-color-step-900: #efe1c4;
+  --ion-color-step-950: #f7ebcd;
+}
+
+/* Clases .ion-color-* para usar color="primary", color="success", etc. */
+.ion-color-primary {
+  --ion-color-base: var(--ion-color-primary);
+  --ion-color-base-rgb: var(--ion-color-primary-rgb);
+  --ion-color-contrast: var(--ion-color-primary-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-primary-contrast-rgb);
+  --ion-color-shade: var(--ion-color-primary-shade);
+  --ion-color-tint: var(--ion-color-primary-tint);
+}
+
+.ion-color-secondary {
+  --ion-color-base: var(--ion-color-secondary);
+  --ion-color-base-rgb: var(--ion-color-secondary-rgb);
+  --ion-color-contrast: var(--ion-color-secondary-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-secondary-contrast-rgb);
+  --ion-color-shade: var(--ion-color-secondary-shade);
+  --ion-color-tint: var(--ion-color-secondary-tint);
+}
+
+.ion-color-tertiary {
+  --ion-color-base: var(--ion-color-tertiary);
+  --ion-color-base-rgb: var(--ion-color-tertiary-rgb);
+  --ion-color-contrast: var(--ion-color-tertiary-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-tertiary-contrast-rgb);
+  --ion-color-shade: var(--ion-color-tertiary-shade);
+  --ion-color-tint: var(--ion-color-tertiary-tint);
+}
+
+.ion-color-success {
+  --ion-color-base: var(--ion-color-success);
+  --ion-color-base-rgb: var(--ion-color-success-rgb);
+  --ion-color-contrast: var(--ion-color-success-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-success-contrast-rgb);
+  --ion-color-shade: var(--ion-color-success-shade);
+  --ion-color-tint: var(--ion-color-success-tint);
+}
+
+.ion-color-warning {
+  --ion-color-base: var(--ion-color-warning);
+  --ion-color-base-rgb: var(--ion-color-warning-rgb);
+  --ion-color-contrast: var(--ion-color-warning-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-warning-contrast-rgb);
+  --ion-color-shade: var(--ion-color-warning-shade);
+  --ion-color-tint: var(--ion-color-warning-tint);
+}
+
+.ion-color-danger {
+  --ion-color-base: var(--ion-color-danger);
+  --ion-color-base-rgb: var(--ion-color-danger-rgb);
+  --ion-color-contrast: var(--ion-color-danger-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-danger-contrast-rgb);
+  --ion-color-shade: var(--ion-color-danger-shade);
+  --ion-color-tint: var(--ion-color-danger-tint);
+}
+
+.ion-color-light {
+  --ion-color-base: var(--ion-color-light);
+  --ion-color-base-rgb: var(--ion-color-light-rgb);
+  --ion-color-contrast: var(--ion-color-light-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-light-contrast-rgb);
+  --ion-color-shade: var(--ion-color-light-shade);
+  --ion-color-tint: var(--ion-color-light-tint);
+}
+
+.ion-color-medium {
+  --ion-color-base: var(--ion-color-medium);
+  --ion-color-base-rgb: var(--ion-color-medium-rgb);
+  --ion-color-contrast: var(--ion-color-medium-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-medium-contrast-rgb);
+  --ion-color-shade: var(--ion-color-medium-shade);
+  --ion-color-tint: var(--ion-color-medium-tint);
+}
+
+.ion-color-dark {
+  --ion-color-base: var(--ion-color-dark);
+  --ion-color-base-rgb: var(--ion-color-dark-rgb);
+  --ion-color-contrast: var(--ion-color-dark-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-dark-contrast-rgb);
+  --ion-color-shade: var(--ion-color-dark-shade);
+  --ion-color-tint: var(--ion-color-dark-tint);
+}
+
+
